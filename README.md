@@ -1,2 +1,11 @@
-# MyPortfolio
-High-performance animated portfolio featuring project deep-dives, modal case studies, and seamless bilingual content switching.
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
